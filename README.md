@@ -10,6 +10,7 @@ Repository containing public privacy policies for applications developed and pub
 - [OEDC Baby Learning Privacy Policy](./oedc_babylearning_privacy_policy.md)
 - [Daily Inspire AI Privacy Policy (`com.slv.daily_inspire_ai`)](./slv_daily_inspire_ai_privacy_policy.md)
 - [SLV PDF Pro Privacy Policy (`com.slv.pdfpro`)](./slv_pdf_pro_privacy_policy.md)
+- [Urban Clouds Privacy Policy (`com.slv.urbanclouds`)](./slv_urbanclouds_privacy_policy.md)
 
 ### Contact & Support
 - **Publisher / Developer:** OEDC (Shree Lakshmi Ventures / Lokanath)
