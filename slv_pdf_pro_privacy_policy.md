@@ -4,7 +4,8 @@
 **Last Updated:** December 6, 2026  
 **Application Name:** SLV PDF Pro  
 **Android Package ID:** `com.slv.pdfpro`  
-**Developer:** OEDC (Lokanath)
+**Developer / Publisher:** OEDC (Shree Lakshmi Ventures / Lokanath)  
+**Contact Email:** `madhusmita852011@gmail.com`
 
 This Privacy Policy explains how **SLV PDF Pro** (the "App") handles device permissions, local user files, and third-party advertising services, and sets out clear ownership and copyright boundaries for users and platform reviewers (including Google Play Console).
 
@@ -16,6 +17,7 @@ Your documents remain strictly private and under your exclusive control:
 
 * **No Cloud Document Storage or Upload:** All PDF viewing, Word/Line/Block text editing, merging, splitting, rotating, compressing, watermarking, digital signing, permanent redaction, password encryption, and DOCX/image/text conversions execute 100% locally on your device.
 * **On-Device Scanning & OCR:** Camera perspective cropping and Optical Character Recognition (OCR) run locally using on-device machine learning (Google ML Kit on-device text recognition). Scanned images and extracted text are never transmitted to any developer server.
+* **Local App Storage, Backups & Recovery:** Recent document metadata, bookmarks, theme settings, saved signatures, and temporary crash-recovery drafts are stored strictly on-device. Optional JSON database backups (`Settings > Export App Database Backup`) are generated locally and shared only when you explicitly choose a destination via your device's share sheet. Temporary editing caches are automatically cleaned up on startup.
 * **No User Accounts Required:** The App does not require registration, login, email verification, or user profiles.
 * **Zero Document Telemetry:** Document titles, file contents, text layers, images, signatures, and passwords are never collected by us or shared with any analytics or advertising SDK.
 
@@ -27,7 +29,7 @@ The App requests only the minimum system permissions required for user-initiated
 
 * **Camera (`android.permission.CAMERA`):** Used solely when you open the Document Scanner to photograph physical pages. Camera frames are processed locally and never uploaded.
 * **Files & Media (`READ_MEDIA_IMAGES`, `READ_EXTERNAL_STORAGE` on Android 12 and below, `WRITE_EXTERNAL_STORAGE` on Android 10 and below):** Used solely to open documents/images you select and to save edited, scanned, or converted files to your device storage.
-* **Network & Advertising (`INTERNET`, `ACCESS_NETWORK_STATE`, `com.google.android.gms.permission.AD_ID`):** Used solely by Google Mobile Ads (AdMob) and Google User Messaging Platform (UMP) to display advertisements and honor your privacy consent choices.
+* **Network & Advertising (`INTERNET`, `ACCESS_NETWORK_STATE`, `com.google.android.gms.permission.AD_ID`):** Merged for Google Mobile Ads (AdMob), Google User Messaging Platform (UMP) consent, and opening user-initiated external links (such as confirmed hyperlinks inside PDFs or Play Store app listings).
 
 ---
 
@@ -45,6 +47,7 @@ To support free access, the App integrates **Google AdMob** (`google_mobile_ads`
 Third-party privacy references:
 * [Google Privacy Policy](https://policies.google.com/privacy)
 * [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
+* [Google AdMob Data Policies](https://support.google.com/admob/answer/6128543)
 
 ---
 
@@ -57,7 +60,7 @@ Third-party privacy references:
 
 ### 5. Children's Privacy
 
-**SLV PDF Pro** is a general productivity application and is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from children.
+**SLV PDF Pro** is a general productivity application and is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information in support correspondence, please contact us so we can delete it promptly.
 
 ---
 
@@ -71,7 +74,7 @@ Third-party privacy references:
 ### 7. Copyright, User Content Ownership & Trademark Clarity
 
 * **Your Ownership of Documents:** You retain 100% of all copyright, ownership, and intellectual property rights in every PDF, scan, image, signature, and exported file you open, create, or edit with **SLV PDF Pro**. The developer claims zero ownership, copyright, or license over your files. You remain solely responsible for ensuring you hold the necessary rights to process, edit, or share any third-party copyrighted documents.
-* **Application Copyright:** The original source code, user interface, and branding of **SLV PDF Pro** (`com.slv.pdfpro`) are Copyright © 2026 OEDC (Lokanath).
+* **Application Copyright:** The original source code, user interface, and branding of **SLV PDF Pro** (`com.slv.pdfpro`) are Copyright © 2026 OEDC (Shree Lakshmi Ventures / Lokanath).
 * **Independent Third-Party & Open-Source Attribution:** **SLV PDF Pro** is an independent product and is not affiliated with, sponsored by, or endorsed by Adobe, Microsoft, or any third-party document vendor. Open-source engines and SDKs integrated into the App—including Chromium PDFium (`pdfrx` / `pdfium_dart`), Flutter, and Google ML Kit—remain the copyrights and trademarks of their respective owners and are credited in-app under **Settings > About SLV PDF Pro > Open-Source Licenses**.
 
 ---
@@ -86,7 +89,7 @@ We may update this Privacy Policy to reflect App improvements or Google Play pol
 
 For privacy questions, Play Console compliance inquiries, copyright notices, or data-handling requests regarding **SLV PDF Pro** (`com.slv.pdfpro`):
 
-* **Developer:** OEDC (Lokanath)
-* **Email:** `lokanath862001@users.noreply.github.com`
+* **Developer / Publisher:** OEDC (Shree Lakshmi Ventures / Lokanath)
+* **Email:** `madhusmita852011@gmail.com`
 * **Source & Support:** [https://github.com/Lokanath862001/SLV-PDF-Pro](https://github.com/Lokanath862001/SLV-PDF-Pro)
 * **Official Policy URL:** [https://github.com/Lokanath862001/allprivacypolicy/blob/main/slv_pdf_pro_privacy_policy.md](https://github.com/Lokanath862001/allprivacypolicy/blob/main/slv_pdf_pro_privacy_policy.md)
