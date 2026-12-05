@@ -3,6 +3,7 @@
 Repository containing public privacy policies for applications developed and published by **OEDC (Shree Lakshmi Ventures / Lokanath)**.
 
 ### Available Privacy Policies:
+- **[OEDC C C++ Learning Privacy Policy (`com.oedc.ccpluspluslearning`)](./oedc_ccplusplus_learning_privacy_policy.md)**
 - **[OEDC English Learning Privacy Policy (Markdown)](./oedc_english_learning_privacy_policy.md)** (`com.oedc.englishlearning`)
 - [OEDC IT Learning Privacy Policy (`org.oedc.oedc_it_learning`)](./oedc_it_learning_privacy_policy.md)
 - [OEDC MindSphere AI Privacy Policy (`com.oedc.mindsphereai`)](./oedc_mindsphere_ai_privacy_policy.md)
