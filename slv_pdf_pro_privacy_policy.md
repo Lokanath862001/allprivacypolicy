@@ -1,88 +1,92 @@
 # Privacy Policy for SLV PDF Pro
 
-**Last Updated: October 6, 2026**
+**Effective Date:** December 6, 2026  
+**Last Updated:** December 6, 2026  
+**Application Name:** SLV PDF Pro  
+**Android Package ID:** `com.slv.pdfpro`  
+**Developer:** OEDC (Lokanath)
 
-**SLV PDF Pro** ("we," "our," or "us"), package name **`com.slv.pdfpro`**, provides a comprehensive, professional document intelligence and PDF utility application for Android. We are deeply committed to user privacy, data security, and full transparency.
-
-This Privacy Policy explains how information is handled when you use the **SLV PDF Pro** mobile application (the "App").
-
----
-
-### 1. 100% Offline-First Architecture & Absolute Document Privacy
-
-Your documents are private, sensitive, and belong exclusively to you.
-
-* **Zero Cloud Document Processing:** All document operations—including PDF reading, authoring, editing, splitting, merging, rotating, compressing, digital signing, watermarking, redaction, and local encryption—occur 100% locally on your device.
-* **On-Device OCR & Scanner:** Optical Character Recognition (OCR), document edge detection, and perspective transformations are executed completely on-device using local machine learning models (Google ML Kit on-device text recognition). Your scanned images, camera captures, and extracted text never leave your device.
-* **No Mandatory Account or Login:** You are never required to register an account, sign in with an email address, or link a social profile to use the App.
-* **Zero Telemetry on Document Content:** Document names, contents, text streams, photos, signatures, and passwords are never transmitted to any analytics, monetization, or remote server.
+This Privacy Policy explains how **SLV PDF Pro** (the "App") handles device permissions, local user files, and third-party advertising services, and sets out clear ownership and copyright boundaries for users and platform reviewers (including Google Play Console).
 
 ---
 
-### 2. Device Permissions & Purpose of Access
+### 1. 100% On-Device Document Processing & Zero Developer Collection
 
-The App requests only the permissions necessary to provide its core local functionality:
+Your documents remain strictly private and under your exclusive control:
 
-* **Camera (`android.permission.CAMERA`):**
-  Required strictly to allow you to photograph documents within the Document Scanner module. All image enhancement, edge detection, perspective correction, and scanning occur locally on your device. Camera streams and captured images are never shared.
-* **Storage & Photos / Media (`READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`, `READ_MEDIA_IMAGES`):**
-  Required to browse, open, view, edit, convert, and save PDF files and images from your local device storage.
-* **Internet & Network Access (`INTERNET`, `ACCESS_NETWORK_STATE`):**
-  Used exclusively for Google Play Billing subscription entitlement checks and loading standard non-intrusive advertisements from Google AdMob.
+* **No Cloud Document Storage or Upload:** All PDF viewing, Word/Line/Block text editing, merging, splitting, rotating, compressing, watermarking, digital signing, permanent redaction, password encryption, and DOCX/image/text conversions execute 100% locally on your device.
+* **On-Device Scanning & OCR:** Camera perspective cropping and Optical Character Recognition (OCR) run locally using on-device machine learning (Google ML Kit on-device text recognition). Scanned images and extracted text are never transmitted to any developer server.
+* **No User Accounts Required:** The App does not require registration, login, email verification, or user profiles.
+* **Zero Document Telemetry:** Document titles, file contents, text layers, images, signatures, and passwords are never collected by us or shared with any analytics or advertising SDK.
 
 ---
 
-### 3. Monetization, Subscriptions & Third-Party Services
+### 2. Android Permissions & Exact Purpose
 
-To provide flexible access, the App utilizes official Google services:
+The App requests only the minimum system permissions required for user-initiated features:
 
-#### A. Google Play Billing
-* When purchasing a subscription (Plus, Pro, Business), all payment transactions, credit card handling, recurring billing, and cancellations are managed directly and securely by Google Play.
-* **We do not collect, process, or store credit card numbers, bank details, UPI information, or payment credentials.**
-* The App merely receives an entitlement token from Google Play confirming whether an active subscription tier exists.
+* **Camera (`android.permission.CAMERA`):** Used solely when you open the Document Scanner to photograph physical pages. Camera frames are processed locally and never uploaded.
+* **Files & Media (`READ_MEDIA_IMAGES`, `READ_EXTERNAL_STORAGE` on Android 12 and below, `WRITE_EXTERNAL_STORAGE` on Android 10 and below):** Used solely to open documents/images you select and to save edited, scanned, or converted files to your device storage.
+* **Network & Advertising (`INTERNET`, `ACCESS_NETWORK_STATE`, `com.google.android.gms.permission.AD_ID`):** Used solely by Google Mobile Ads (AdMob) and Google User Messaging Platform (UMP) to display advertisements and honor your privacy consent choices.
 
-#### B. Google AdMob (Advertisements)
-* For free-tier users and during testing periods, the App may display advertisements via Google AdMob to support ongoing development.
-* AdMob may collect pseudonymous device information, including Google Advertising ID (GAID), IP address, and general diagnostic/interaction metrics.
-* **Ad Policy Guarantee:** Advertisements are strictly suppressed during sensitive document workflows, including active camera capture, document editing, password entry, signature placement, native printing, and recovery. Users on ad-free paid plans receive zero advertisements.
-* You can manage or opt out of personalized advertising at any time in your Android device settings (**Settings > Google > Ads**).
+---
 
-For more details on Google's privacy practices:
+### 3. Google Play Data Safety & Third-Party Advertising (Google AdMob)
+
+**SLV PDF Pro** provides all PDF editing, scanning, OCR, security, and conversion features free of charge with **zero paid subscriptions and zero in-app purchases**. We do not collect payment cards, bank details, or financial information.
+
+To support free access, the App integrates **Google AdMob** (`google_mobile_ads`):
+
+* **Data Handled by Google AdMob SDK:** When internet connectivity is available, the Google AdMob SDK may automatically collect pseudonymous identifiers and technical signals, including the Google Advertising ID (GAID), coarse IP-based location, app interaction events, and crash/diagnostic metrics for ad delivery, frequency capping, and fraud/invalid-traffic prevention. Data sent by the Google Mobile Ads SDK is encrypted in transit (HTTPS/TLS).
+* **Consent Management (GDPR / EEA / UK / US State Laws):** Where required by applicable law, the App presents Google's User Messaging Platform (UMP) consent form. You can review or update your consent preferences anytime inside the App at **Settings > Privacy & Ad Consent** or **Settings > Privacy Policy > Manage Privacy & Ad Consent**.
+* **System Opt-Out:** You may reset or delete your Advertising ID at any time in Android Settings (**Settings > Google > Ads**).
+* **Sensitive Workflow Protection:** Ads are never shown during active document editing, camera capture, signature placement, or password entry.
+
+Third-party privacy references:
 * [Google Privacy Policy](https://policies.google.com/privacy)
 * [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
 
 ---
 
-### 4. Data Retention & User Control
+### 4. Local Data Retention & Deletion
 
-* **Local Storage Control:** All created documents, scans, drafts, signatures, and app preferences reside strictly in your local device storage (and private app sandbox via Hive).
-* **Instant Deletion:** You can delete any document, scan, or draft directly within the App. If you clear the App's data via Android Settings (**Settings > Apps > SLV PDF Pro > Storage > Clear Data**) or uninstall the App, all locally cached files and application settings are permanently deleted.
-* **Subscription Expiration Safety:** If a paid subscription expires or is cancelled, user documents are **never** deleted or locked. All created files remain fully readable and accessible on your device.
+* **On-Device Storage:** Recent document metadata, bookmarks, app theme settings, and saved signatures are stored locally on your device.
+* **Instant Deletion (No Server Data Exists):** Because we do not operate user accounts or cloud storage, no personal data is stored on developer servers. You can erase all local app data immediately via **Settings > Clear Database Cache**, Android **Settings > Apps > SLV PDF Pro > Storage > Clear Data**, or by uninstalling the App. Uninstalling or clearing cache does not delete your original PDF files stored in public device folders.
 
 ---
 
-### 5. Children's Privacy (COPPA & GDPR Compliance)
+### 5. Children's Privacy
 
-The App does not knowingly collect or solicit personal information from children under the age of 13 (or the applicable age of digital consent). The App is designed as a productivity tool for students, professionals, and general users.
+**SLV PDF Pro** is a general productivity application and is not directed to children under the age of 13 (or the minimum digital consent age in your jurisdiction). We do not knowingly collect personal information from children.
 
 ---
 
 ### 6. Security Safeguards
 
-The App incorporates local cryptographic protection mechanisms:
-* Standard AES encryption for password-protected PDF files.
-* Permanent, destructive text purging for the Redaction tool (ensuring redacted content cannot be retrieved or inspected in the PDF stream).
+* Supports standard PDF password protection and permanent content-stream redaction processed locally on-device.
+* Edited PDFs are saved non-destructively to new files so original source documents remain intact unless you explicitly delete them.
 
 ---
 
-### 7. Changes to This Privacy Policy
+### 7. Copyright, User Content Ownership & Trademark Clarity
 
-We may periodically update this Privacy Policy to reflect app enhancements or legal requirements. Updated policies will be posted directly to this repository with an updated "Last Updated" date.
+* **Your Ownership of Documents:** You retain 100% of all copyright, ownership, and intellectual property rights in every PDF, scan, image, signature, and exported file you open, create, or edit with **SLV PDF Pro**. The developer claims zero ownership, copyright, or license over your files. You remain solely responsible for ensuring you hold the necessary rights to process, edit, or share any third-party copyrighted documents.
+* **Application Copyright:** The original source code, user interface, and branding of **SLV PDF Pro** (`com.slv.pdfpro`) are Copyright © 2026 OEDC (Lokanath).
+* **Independent Third-Party & Open-Source Attribution:** **SLV PDF Pro** is an independent product and is not affiliated with, sponsored by, or endorsed by Adobe, Microsoft, or any third-party document vendor. Open-source engines and SDKs integrated into the App—including Chromium PDFium (`pdfrx` / `pdfium_dart`), Flutter, and Google ML Kit—remain the copyrights and trademarks of their respective owners and are credited in-app under **Settings > About SLV PDF Pro > Open-Source Licenses**.
 
 ---
 
-### 8. Contact Us
+### 8. Changes to This Privacy Policy
 
-If you have any questions, feedback, or privacy concerns regarding **SLV PDF Pro**, please contact us via our developer GitHub profile:
-* **Developer:** OEDC
-* **GitHub Repository:** [https://github.com/Lokanath862001/SLV-PDF-Pro](https://github.com/Lokanath862001/SLV-PDF-Pro)
+We may update this Privacy Policy to reflect App improvements or Google Play policy updates. Any revisions will be published at this URL and inside the App with an updated **Last Updated** date.
+
+---
+
+### 9. Contact Information
+
+For privacy questions, Play Console compliance inquiries, copyright notices, or data-handling requests regarding **SLV PDF Pro** (`com.slv.pdfpro`):
+
+* **Developer:** OEDC (Lokanath)
+* **Email:** `lokanath862001@users.noreply.github.com`
+* **Source & Support:** [https://github.com/Lokanath862001/SLV-PDF-Pro](https://github.com/Lokanath862001/SLV-PDF-Pro)
+* **Official Policy URL:** [https://github.com/Lokanath862001/allprivacypolicy/blob/main/slv_pdf_pro_privacy_policy.md](https://github.com/Lokanath862001/allprivacypolicy/blob/main/slv_pdf_pro_privacy_policy.md)
